@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+logs/
+runs/
+
+data/raw/
+data/processed/
+*.pkl
+*.mat
+
+*.ckpt
+*.pt
+*.pth
+
+.DS_Store

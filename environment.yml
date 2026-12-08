@@ -1,0 +1,17 @@
+name: nd-einet
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.7
+  - pip=24.2
+  - pip:
+      - numpy==1.26.4
+      - scipy==1.13.1
+      - h5py==3.12.1
+      - scikit-learn==1.5.2
+      - matplotlib==3.9.2
+      - torch==2.4.1
+      - einops==0.8.0
+      - tensorboardX==2.6.2.2
+      - protobuf==4.25.3
+      - tqdm==4.66.5
